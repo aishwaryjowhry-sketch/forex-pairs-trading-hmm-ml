@@ -1,0 +1,30 @@
+PAIRS TRADING REPORT
+Train: 2024-01-02 22:45:00+00:00 to 2025-10-12 23:00:00+00:00
+Test:  2025-10-12 23:15:00+00:00 to 2026-12-18 21:45:00+00:00
+Return correlation (train): 0.782
+Hedge ratio (train): 1.1864
+Engle-Granger t-stat (train): 15-min -2.68, daily -2.52
+Critical values: 1% -3.90, 5% -3.34, 10% -3.04 (cointegrated if t is below)
+Round-trip cost per leg: 2.0 pips. Exposure 1x, non-compounded.
+
+                           Original  ML-filtered
+PnL (%)                      -5.255       -5.255
+Number of trades            441.000      441.000
+Max drawdown (%)              5.760        5.760
+Sharpe (annualised, rf=0)    -3.931       -3.931
+Win rate (%)                 51.701       51.701
+Profit factor                 0.574        0.574
+
+ML on test signals (positive class = take-profit):
+Accuracy                      0.762
+Precision                     0.762
+Recall                        1.000
+F1                            0.865
+Always-take-trade accuracy    0.762
+
+Exit reasons (original):
+reason
+take_profit    336
+stop_loss       93
+time_stop       11
+end_of_data      1
